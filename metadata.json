@@ -1,0 +1,8 @@
+{
+  "name": "Remix Chỉ thị pH Tự nhiên — Anthocyanin \u0026 Hoa Cẩm Tú Cầu",
+  "description": "Mô phỏng Khoa học Tự nhiên 8 tương tác 3D minh họa chất chỉ thị pH tự nhiên: hoa cẩm tú cầu đổi màu theo pH đất (ion Al³⁺) và chiết xuất bắp cải tím (Anthocyanin tự do).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
